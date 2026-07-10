@@ -2,6 +2,7 @@
   "compilerOptions": {
     "module": "Nodenext",
     "moduleResolution": "Nodenext",
+    "types": ["node","jest"],
     "resolvePackageJsonExports": true,
     "esModuleInterop": true,
     "isolatedModules": true,
@@ -12,6 +13,7 @@
     "allowSyntheticDefaultImports": true,
     "target": "ES2022",
     "sourceMap": true,
+    // "rootDir": "./src",
     "outDir": "./dist",
     // "baseUrl": "./",
     "incremental": true,
@@ -23,4 +25,8 @@
     "noFallthroughCasesInSwitch": false,
    
   }
+
+
+
 }
+
